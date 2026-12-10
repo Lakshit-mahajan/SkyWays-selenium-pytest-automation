@@ -1,0 +1,9 @@
+{
+    "data":[{
+        "url":"https://www.practiceqaautomation.com/apps/flights",
+        "from_":"Singapore",
+        "to":"Singapore",
+        "ticket_month":"Dec",
+        "ticket_date":"4"
+    }]
+}

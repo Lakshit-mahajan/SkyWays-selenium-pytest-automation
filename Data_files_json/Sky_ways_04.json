@@ -1,0 +1,13 @@
+{
+    "data":[{
+
+        "url":"https://www.practiceqaautomation.com/apps/flights",
+        "from_":"Mumbai",
+        "to":"Singapore",
+        "ticket_month":"Dec",
+        "ticket_date":"4",
+        "Airline_name":"SkyWays"
+
+
+    }]
+}

@@ -1,0 +1,19 @@
+{
+    "data":[{
+        "url":"https://www.practiceqaautomation.com/apps/flights",
+        "from_":"Bengaluru",
+        "to":"Singapore",
+        "ticket_month":"Dec",
+        "ticket_date":"11",
+        "return_ticket_month":"Dec",
+        "return_ticket_date":"14",
+        "first_name":"lakshit",
+        "last_name":"lellelele",
+        "email":"ellel@gmail.com",
+        "phone":"8787878787",
+        "seat_number_":"seat-5A",
+        "card_number":"42424242424242424242",
+        "card_expiry":"11/26",
+        "cvv":"111"
+        }]
+}

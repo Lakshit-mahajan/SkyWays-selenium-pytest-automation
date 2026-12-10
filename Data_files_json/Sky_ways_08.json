@@ -1,0 +1,13 @@
+{
+    "data":[{
+        "url":"https://www.practiceqaautomation.com/apps/flights",
+        "from_":"Bengaluru",
+        "to":"Singapore",
+        "ticket_month":"Dec",
+        "ticket_date":"7",
+        "first_name":"A1",
+        "last_name":"lellelele",
+        "email":"ellel@gmail.com",
+        "phone":"8787878787"
+        }]
+}
